@@ -6,6 +6,12 @@
     "icon": "/icons/budget.svg"
   },
   {
+    "name": "Documents",
+    "url": "https://documents.grantlonie.com",
+    "description": "Markdown notes with tags, comments, and sharing.",
+    "icon": "/icons/documents.svg"
+  },
+  {
     "name": "Job Fit",
     "url": "https://job-fit.grantlonie.com",
     "description": "Accomplishments, JD matching, and employer share packs.",
